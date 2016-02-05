@@ -1,10 +1,10 @@
-Bibliografski podaci:  
+Bibliografski podaci:
 
 UDK
-Naučno polje                                     Tehničko tehnološke nauke
+Naučno polje                                     Tehničko tehnološke nauke.
 Naučna oblast                                    Elektronika i računarstvo
-Institucija                                           Visoka tehnološka škola strukovnih studija u Šapcu
-Mentor rada                                       dr Vladimir Stanojević
+Institucija                                      Visoka tehnološka škola strukovnih studija u Šapcu
+Mentor rada                                      dr Vladimir Stanojević
 Broj stranica
 Broj slika
 Broj tabela
@@ -16,3 +16,4 @@ Komisija za odbranu:
 2. dr Vladimir Stanojević, mentor
 3.
 Rad odložen u biblioteci Visoke tehnološke tehničke škole strukovnih studija u Šapcu
+
